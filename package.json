@@ -8,6 +8,14 @@
   ],
   "license": "MIT",
   "author": "Alexander Burneikis",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/burneikis/pi-seq-reads.git"
+  },
+  "homepage": "https://github.com/burneikis/pi-seq-reads#readme",
+  "bugs": {
+    "url": "https://github.com/burneikis/pi-seq-reads/issues"
+  },
   "type": "module",
   "files": [
     "index.ts",

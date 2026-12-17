@@ -27,8 +27,6 @@ export default function (pi: ExtensionAPI) {
     const tool = create(cwd);
     pi.registerTool({
       ...tool,
-      promptSnippet: tool.promptSnippet,
-      promptGuidelines: tool.promptGuidelines,
       executionMode: "sequential",
     });
   }

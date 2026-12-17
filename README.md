@@ -12,13 +12,11 @@ runs one call at a time.
 ## What stays parallel
 
 - Batches with no file tools, e.g. `bash` + `bash`, `bash` + `web_search`, several `subagent` calls.
-- `bash` is not overridden, so it keeps working with extensions that replace it (pi-pause).
+- `bash` is not overridden, so it keeps working with extensions that replace it, such as [pi-pause](https://github.com/burneikis/pi-pause).
   To make bash batches sequential too, add `executionMode: "sequential"` where that bash is registered.
 
 ## Install
 
-Add the path to `packages` in `~/.pi/agent/settings.json`:
-
-```json
-"packages": ["../../Code/pi-seq-reads"]
+```
+pi install git:github.com/burneikis/pi-seq-reads
 ```
