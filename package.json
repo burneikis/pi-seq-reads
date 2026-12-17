@@ -1,0 +1,25 @@
+{
+  "name": "pi-seq-reads",
+  "version": "1.0.0",
+  "description": "Run any tool batch that touches files sequentially, so reads never race a write in the same batch",
+  "keywords": [
+    "pi-package",
+    "pi-extension"
+  ],
+  "license": "MIT",
+  "author": "Alexander Burneikis",
+  "type": "module",
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
